@@ -1,0 +1,6 @@
+{
+  "name": "Trigonometri Explorer",
+  "description": "Media pembelajaran matematika interaktif berbasis Discovery Learning terbimbing untuk siswa kelas XI SMA yang menghubungkan lingkaran satuan, tabel, dan grafik trigonometri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
